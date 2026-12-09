@@ -1,5 +1,7 @@
 # openmarina
 
+Maintained by [Mago Marine](https://magomarine.com), Miami, FL.
+
 **Clean marine data in one line — no parsers, no unit conversions, no agency quirks.**
 
 ```python
